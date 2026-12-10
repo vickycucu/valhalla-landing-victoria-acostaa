@@ -39,7 +39,6 @@ valhalla-landing-victoria-acosta/
 │   ├── img/
 │   └── icons/
 ├── README.md
-└── PROMPTS.md
 ```
 
 Ajusta este árbol para que represente exactamente los archivos que existen en tu repositorio.
@@ -98,16 +97,7 @@ Integra los cambios a la rama principal mediante Pull Requests y verifica el res
 
 ## Plus realizados
 
-- **Plus A — Framework CSS:** [Indica si lo realizaste. Si sí, especifica Foundation, Tailwind o Bootstrap y cómo lo aplicaste.]
-- **Plus B — IA:** se documenta el uso puntual de IA en `PROMPTS.md`. Conserva únicamente los prompts que realmente hayas utilizado y describe con honestidad qué partes revisaste, modificaste o descartaste.
-
-## Declaración de uso de IA
-
-**Uso de IA:** [Sí/No].
-
-Si la respuesta es sí, se utilizó como apoyo puntual para [indicar tareas concretas, por ejemplo: revisar estructura semántica, sugerir mejoras responsive o explicar propiedades CSS]. La implementación final fue revisada y adaptada por el/la desarrollador/a, quien debe poder explicar cada decisión y cada línea del código.
-
-Consulta el registro detallado en [`PROMPTS.md`](PROMPTS.md).
+- **Plus A — Framework CSS:** Bootstrap 5.3.3
 
 ## Retos encontrados y soluciones
 
@@ -115,7 +105,16 @@ Consulta el registro detallado en [`PROMPTS.md`](PROMPTS.md).
   **Solución:** [Explica qué cambiaste y cómo comprobaste que funcionara.]
 - **Reto:** [Describe otro problema real, si aplica.]
   **Solución:** [Explica la solución aplicada.]
+## Retos encontrados y soluciones
 
-## Cumplimiento ISO-7Q
+- **Reto:** Durante la validación del código HTML en W3C se encontraron advertencias relacionadas con el uso de barras diagonales (`/`) al final de etiquetas vacías como `meta`, `link`, `input` e `img`.
 
-La documentación de la prueba solicita incluir esta declaración, pero no define qué norma, estándar o conjunto de controles corresponde a “ISO-7Q”. Por ese motivo, no es posible certificar de forma verificable el cumplimiento de una norma con ese nombre únicamente a partir de los requisitos suministrados. La landing debe evaluarse con los criterios técnicos efectivamente especificados en la prueba —estructura semántica, accesibilidad, responsive, calidad del código y publicación— y cualquier declaración formal de conformidad debe basarse en los criterios oficiales de la norma que indique el equipo evaluador.
+  **Solución:** Se eliminaron las barras diagonales innecesarias de las etiquetas HTML, conservando su estructura y atributos. Posteriormente, se realizaron nuevamente las validaciones en W3C.
+
+- **Reto:** Se presentó una dificultad con el nombre de la hoja de estilos CSS, ya que inicialmente estaba guardada como `styless.css`, mientras que el proyecto utilizaba la referencia `styles.css`.
+
+  **Solución:** Se corrigió el nombre del archivo a `styles.css` y se verificó que la referencia en el HTML coincidiera con su ubicación dentro de la carpeta `css`.
+
+- **Reto:** Fue necesario integrar los cambios realizados en la rama `Documentos` con la rama principal `main`.
+
+  **Solución:** Se actualizaron los cambios de `main` mediante `git pull`, posteriormente se utilizó `git merge Documentos` para integrar ambas ramas y finalmente se preparó la publicación de los cambios en GitHub.
