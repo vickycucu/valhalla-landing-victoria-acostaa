@@ -4,12 +4,12 @@
 
 ## Información del proyecto
 
-- **Nombre del proyecto:** Vortiq Systems — Landing Page
-- **Desarrollador/a:** [Nombre completo]
-- **Clan:** [Nombre del clan]
-- **Cohorte:** [Número o nombre de cohorte]
-- **Repositorio:** [URL del repositorio público]
-- **Sitio publicado:** [URL de GitHub Pages]
+- **Nombre del proyecto:** valhalla-landing-victoria-acosta
+- **Desarrollador/a:** Victoria Acosta
+- **Clan:** Nakamoto
+- **Cohorte:** 8
+- **Repositorio:** https://github.com/vickycucu/valhalla-landing-victoria-acostaa
+- **Sitio publicado:** https://vickycucu.github.io/valhalla-landing-victoria-acostaa/
 
 ## Descripción
 
@@ -31,7 +31,7 @@ El proyecto está organizado en HTML semántico y CSS, con enfoque mobile-first 
 ## Estructura del repositorio
 
 ```text
-vortiq-systems-landing/
+valhalla-landing-victoria-acosta/
 ├── index.html
 ├── css/
 │   └── styles.css
